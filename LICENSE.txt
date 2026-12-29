@@ -1,0 +1,16 @@
+fundus-eye-disease-detection-opencv/
+│
+├── assets/
+│   └── project-banner.svg
+│
+├── src/
+│   └── fundus_detection.py
+│
+├── results/
+│   ├── amd-defected-image.png
+│   ├── diabetic-retinopathy-defected-image.png
+│   ├── normal-retina-image.png
+│   └── analysis-results.csv
+│
+├── requirements.txt
+└── README.md
