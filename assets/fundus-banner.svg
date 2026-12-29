@@ -1,0 +1,74 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1020"/>
+      <stop offset="55%" stop-color="#17132C"/>
+      <stop offset="100%" stop-color="#101D32"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#67E8F9"/>
+    </linearGradient>
+    <radialGradient id="retina">
+      <stop offset="0%" stop-color="#F6A36B"/>
+      <stop offset="55%" stop-color="#C45B65"/>
+      <stop offset="100%" stop-color="#562B53"/>
+    </radialGradient>
+    <clipPath id="eyeClip">
+      <circle cx="965" cy="175" r="125"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="350" rx="22" fill="url(#bg)"/>
+
+  <circle cx="965" cy="175" r="143" fill="none" stroke="#A78BFA" stroke-opacity=".25" stroke-width="1.5"/>
+  <circle cx="965" cy="175" r="133" fill="none" stroke="#67E8F9" stroke-opacity=".25" stroke-width="1"/>
+
+  <g clip-path="url(#eyeClip)">
+    <circle cx="965" cy="175" r="125" fill="url(#retina)"/>
+    <circle cx="1010" cy="155" r="19" fill="#F7C88A" opacity=".9"/>
+
+    <g fill="none" stroke="#F8C2A0" stroke-linecap="round">
+      <path d="M1010 155 C970 145 955 115 920 95 S880 65 860 45" stroke-width="5"/>
+      <path d="M1010 155 C970 165 940 185 900 180 S865 190 845 210" stroke-width="4"/>
+      <path d="M1010 155 C980 185 980 220 950 245 S925 280 915 305" stroke-width="4"/>
+      <path d="M1010 155 C1045 130 1070 105 1090 80" stroke-width="4"/>
+      <path d="M1010 155 C1050 175 1080 200 1110 225" stroke-width="4"/>
+      <path d="M1010 155 C1025 115 1035 85 1055 55" stroke-width="3"/>
+      <path d="M920 95 C900 100 880 95 860 105" stroke-width="2.5"/>
+      <path d="M920 95 C910 75 915 60 905 45" stroke-width="2"/>
+      <path d="M900 180 C880 160 865 155 845 155" stroke-width="2.5"/>
+      <path d="M900 180 C885 205 875 225 855 235" stroke-width="2"/>
+      <path d="M950 245 C930 235 910 230 890 235" stroke-width="2.5"/>
+      <path d="M950 245 C955 270 950 290 940 310" stroke-width="2"/>
+      <path d="M1090 80 C1100 60 1115 50 1130 45" stroke-width="2"/>
+      <path d="M1110 225 C1130 220 1145 230 1160 240" stroke-width="2"/>
+    </g>
+    <g fill="#F7C88A" opacity=".7">
+      <circle cx="900" cy="180" r="4"/>
+      <circle cx="920" cy="95" r="4"/>
+      <circle cx="950" cy="245" r="4"/>
+      <circle cx="1090" cy="80" r="4"/>
+    </g>
+  </g>
+
+  <path d="M65 75 H145" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+  <text x="65" y="130" fill="#F8FAFC" font-family="Georgia,serif" font-size="43" font-weight="bold" letter-spacing="1">
+    FUNDUS EYE
+  </text>
+  <text x="65" y="181" fill="#F8FAFC" font-family="Georgia,serif" font-size="43" font-weight="bold" letter-spacing="1">
+    DISEASE DETECTION
+  </text>
+  <text x="67" y="222" fill="#C4B5FD" font-family="Arial,sans-serif" font-size="17" letter-spacing="2">
+    COMPUTER VISION • OPENCV • BIOMEDICAL AI
+  </text>
+  <text x="67" y="263" fill="#94A3B8" font-family="Arial,sans-serif" font-size="15">
+    Retinal Vessel Segmentation  |  Lesion Analysis
+  </text>
+
+  <path d="M65 290 H580" stroke="#64748B" stroke-opacity=".4"/>
+  <text x="67" y="319" fill="#CBD5E1" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">
+    A BIOMEDICAL IMAGE PROCESSING PROJECT
+  </text>
+</svg>
