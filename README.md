@@ -1,7 +1,7 @@
 <p align="center">
   <img src="assets/fundus-banner.svg" width="100%" alt="Fundus Eye Disease Detection Banner">
 </p>
-# 👁️ Fundus Eye Disease Detection using OpenCV
+
 
 <p align="center">
   <b>Automated Retinal Image Analysis | Blood Vessel Segmentation | Lesion Detection</b>
